@@ -1,0 +1,1402 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Releases &#8212; stable-pretraining 0.1.dev1+g4b656717a documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="../_static/documentation_options.js?v=c4d655d4"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'releases';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex/" />
+    <link rel="search" title="Search" href="../search/" />
+    <link rel="next" title="Contributing" href="../contributing/" />
+    <link rel="prev" title="stable-pretraining" href="../" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search/"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">stable-pretraining 0.1.dev1+g4b656717a documentation</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../">stable-pretraining</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Releases</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contributing/">Contributing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../bibliography/">Bibliography</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Guides</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../guides/quickstart/">Run your first SSL experiment</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../guides/custom_images/">Train SimCLR on your images</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../guides/online_evaluation/">Add an online probe</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../guides/resume/">Resume training with full state</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../guides/jet/">Jet: invertible images, tokens, and exact logdet</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../guides/agents/">Use stable-pretraining with a coding agent</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../cache_dir/">Cache directory &amp; run layout</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../cli/">CLI reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tpu/">Google TPUs (experimental)</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">API</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/backbone/">stable_pretraining.backbone</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.MLP/">MLP</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.Resnet9/">Resnet9</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.NetworkInNetwork/">NetworkInNetwork</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.ConvMixer/">ConvMixer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.Jet/">Jet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.TS2VecEncoder/">TS2VecEncoder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.capi_backbone/">capi_backbone</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.from_timm/">from_timm</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.from_torchvision/">from_torchvision</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.set_embedding_dim/">set_embedding_dim</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.TeacherStudentWrapper/">TeacherStudentWrapper</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.DirectPredictor/">DirectPredictor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.IterNorm/">IterNorm</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.EvalOnly/">EvalOnly</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.PointTokenizer/">PointTokenizer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.PointSequencer/">PointSequencer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.PointTokenTransformer/">PointTokenTransformer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.DIMEmbedding/">DIMEmbedding</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.LocalGlobalCritic/">LocalGlobalCritic</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.backbone.farthest_point_indices/">farthest_point_indices</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/data/">stable_pretraining.data</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.DataModule/">DataModule</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.Collator/">Collator</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.Dataset/">Dataset</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.FromTorchDataset/">FromTorchDataset</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.HFDataset/">HFDataset</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.Subset/">Subset</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.GMM/">GMM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.MinariStepsDataset/">MinariStepsDataset</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.MinariEpisodeDataset/">MinariEpisodeDataset</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.swiss_roll/">swiss_roll</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.generate_perlin_noise_2d/">generate_perlin_noise_2d</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.perlin_noise_3d/">perlin_noise_3d</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.Categorical/">Categorical</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.ExponentialMixtureNoiseModel/">ExponentialMixtureNoiseModel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.ExponentialNormalNoiseModel/">ExponentialNormalNoiseModel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.RepeatedRandomSampler/">RepeatedRandomSampler</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.SupervisedBatchSampler/">SupervisedBatchSampler</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.RandomBatchSampler/">RandomBatchSampler</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.fold_views/">fold_views</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.random_split/">random_split</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.download/">download</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.bulk_download/">bulk_download</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.transforms/">stable_pretraining.data.transforms</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.dataset_stats/">stable_pretraining.data.dataset_stats</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.data.synthetic_data/">stable_pretraining.data.synthetic_data</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/forward/">stable_pretraining.forward</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/losses/">stable_pretraining.losses</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.NTXEntLoss/">NTXEntLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.NegativeCosineSimilarity/">NegativeCosineSimilarity</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.VICRegLoss/">VICRegLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.BarlowTwinsLoss/">BarlowTwinsLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.CLIPLoss/">CLIPLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.LeWMLoss/">LeWMLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.SigLIPLoss/">SigLIPLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.SpectralContrastiveLoss/">SpectralContrastiveLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.BYOLLoss/">BYOLLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.DINOv2Loss/">DINOv2Loss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.iBOTPatchLoss/">iBOTPatchLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.MAELoss/">MAELoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.SwAVLoss/">SwAVLoss</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.losses.VCRegLoss/">VCRegLoss</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/manager/">stable_pretraining.manager</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.manager.Manager/">Manager</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/methods/">stable_pretraining.methods</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/adnce/">ADNCE</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/adnce_guide/">ADNCE: adaptive contrastive comparisons</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/align_uniform/">Alignment &amp; Uniformity</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/all4one/">All4One</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/all4one_guide/">All4One training and reference audit</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/barlow_twins/">Barlow Twins</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/bayesncl/">BayesNCL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/beit/">BEiT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/byol/">BYOL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/capi/">CAPI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/cmae/">CMAE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/cmc/">CMC</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/corinfomax/">CorInfoMax</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/costar/">COSTAR</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/cplearn/">CPLearn</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/cplearn_guide/">CPLearn: collapse-proof non-contrastive learning</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/cross_mae/">CrossMAE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/data2vec/">Data2Vec</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/dcl/">DCL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/densecl/">DenseCL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/diet/">DIET</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/dino/">DINO</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/dinov2/">DINOv2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/dinov3/">DINOv3</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/directclr/">DirectCLR</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/directclr_guide/">DirectCLR</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/directpred/">DirectPred</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/equimod/">EquiMod</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/flatnce/">FlatNCE</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/flip/">FLIP</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/flip_guide/">FLIP: masked image-text pretraining</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/frossl/">FroSSL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/hcl/">HCL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/ijepa/">I-JEPA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/ibot/">iBOT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/igpt/">iGPT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/iwm/">IWM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/jem/">JEM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/lehami/">LeHami</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/lejepa/">LeJEPA</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/levljepa/">LeVLJEPA</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/levljepa_guide/">LeVLJEPA integration and validation</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/lewm/">LeWM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/lfr/">LFR</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/dim/">Local DIM (JSD)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/mae/">MAE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/maskfeat/">MaskFeat</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/mec/">MEC</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/mim_refiner/">MIMRefiner</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/mmcr/">MMCR</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/mmcr_guide/">MMCR: maximum manifold capacity representations</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/mocov2/">MoCov2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/mocov3/">MoCov3</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/msf/">MSF</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/msn/">MSN</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/nepa/">NEPA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/nnclr/">NNCLR</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/pcl/">PCL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/pirl/">PIRL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/pmsn/">PMSN</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/point_jepa/">Point-JEPA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/poly_view/">Poly-View</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/rcaux/">RC-aux</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/lpjepa/">Rectified LpJEPA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/resa/">ReSA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/ressl/">ReSSL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/rince/">RINCE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/rotnet/">RotNet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/salt/">SALT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/sce/">SCE</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/sfrik/">SFRIK</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/sfrik_guide/">SFRIK</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/siglip/">SigLIP</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/simclr/">SimCLR</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../api/methods/simco/">SimCo</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../api/methods/simco_guide/">SimCo on CIFAR-10 and CIFAR-100</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/simdinov2/">SimDINOv2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/simmim/">SimMIM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/simsiam/">SimSiam</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/spectral_cl/">SpectralCL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/ssley/">SSL-EY</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/subjepa/">Sub-JEPA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/swav/">SwAV</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/tico/">TiCO</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/ts2vec/">TS2Vec</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/twist/">TWIST</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/vibcreg/">VIbCReg</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/vicreg/">VICReg</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/vicregl/">VICRegL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/visreg/">VISReg</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/wmse/">WMSE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/methods/lambda_jepa/">λ-JEPA</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/module/">stable_pretraining.module</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.module.Module/">Module</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/monitors/">stable_pretraining.callbacks</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.OnlineProbe/">OnlineProbe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.OnlineKNN/">OnlineKNN</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.OnlineWriter/">OnlineWriter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.RankMe/">RankMe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.Sparsity/">Sparsity</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.LiDAR/">LiDAR</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.EarlyStopping/">EarlyStopping</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.TrainerInfo/">TrainerInfo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.LoggingCallback/">LoggingCallback</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.ModuleSummary/">ModuleSummary</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.SklearnCheckpoint/">SklearnCheckpoint</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.ImageRetrieval/">ImageRetrieval</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.PCATokenVisualizer/">PCATokenVisualizer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.AttentionVisualizer/">AttentionVisualizer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.OnlineImageDecoder/">OnlineImageDecoder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.callbacks.ReconViz/">ReconViz</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/optim/">stable_pretraining.optim</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.optim.LARS/">LARS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.optim.CosineDecayer/">CosineDecayer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.optim.LinearWarmup/">LinearWarmup</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.optim.LinearWarmupCosineAnnealing/">LinearWarmupCosineAnnealing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.optim.LinearWarmupCyclicAnnealing/">LinearWarmupCyclicAnnealing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.optim.LinearWarmupThreeStepsAnnealing/">LinearWarmupThreeStepsAnnealing</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/registry/">stable_pretraining.registry</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.registry.RegistryLogger/">RegistryLogger</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.registry.Registry/">Registry</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.registry.RunRecord/">RunRecord</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.registry.open_registry/">open_registry</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../api/web/">stable_pretraining.web</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.web.serve/">serve</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../api/gen_modules/stable_pretraining.web.scan.RunScanner/">RunScanner</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/releases.rst" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.rst</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Releases</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#unreleased">Unreleased</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-1">Version 0.1</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="releases">
+<span id="id1"></span><h1>Releases<a class="headerlink" href="#releases" title="Link to this heading">#</a></h1>
+<section id="unreleased">
+<h2>Unreleased<a class="headerlink" href="#unreleased" title="Link to this heading">#</a></h2>
+<p><strong>Packaging</strong></p>
+<ul class="simple">
+<li><p>uv project support: <code class="docutils literal notranslate"><span class="pre">requires-python</span> <span class="pre">=</span> <span class="pre">&quot;&gt;=3.11&quot;</span></code> (the version CI tests), a
+committed <code class="docutils literal notranslate"><span class="pre">uv.lock</span></code>, a <code class="docutils literal notranslate"><span class="pre">dev</span></code> dependency group (<code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">sync</span></code> gives the full
+dev environment) and <code class="docutils literal notranslate"><span class="pre">.python-version</span></code>. CI installs with <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">sync</span> <span class="pre">--locked</span></code>; the pins from
+<code class="docutils literal notranslate"><span class="pre">requirements-ci.txt</span></code> moved to <code class="docutils literal notranslate"><span class="pre">[tool.uv]</span> <span class="pre">constraint-dependencies</span></code>, so
+unit tests now run against the locked versions too. <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">-e</span> <span class="pre">&quot;.[dev]&quot;</span></code>
+is unchanged.</p></li>
+</ul>
+<p><strong>TPU support (experimental)</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">accelerator:</span> <span class="pre">tpu</span></code> in a trainer config now runs on Google TPUs through
+<code class="docutils literal notranslate"><span class="pre">torch_tpu</span></code>: <code class="docutils literal notranslate"><span class="pre">Manager</span></code> swaps in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.utils.tpu.TPUAccelerator</span></code> with a TPU strategy and
+<code class="docutils literal notranslate"><span class="pre">bf16-mixed</span></code> autocast. New <code class="docutils literal notranslate"><span class="pre">tpu</span></code> extra, <code class="docutils literal notranslate"><span class="pre">tpu</span></code> pytest marker and
+<code class="docutils literal notranslate"><span class="pre">docs/source/tpu.rst</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">devices:</span> <span class="pre">N</span></code> trains over every chip of a multi-chip host with DDP
+(<code class="docutils literal notranslate"><span class="pre">stable_pretraining.utils.tpu.TPUDDPStrategy</span></code>), one process per chip.
+Start it with <code class="docutils literal notranslate"><span class="pre">torchrun</span></code>, or with plain <code class="docutils literal notranslate"><span class="pre">python</span></code>: <code class="docutils literal notranslate"><span class="pre">Manager</span></code> then
+launches the workers itself the way <code class="docutils literal notranslate"><span class="pre">torch_tpu</span></code> documents
+(<code class="docutils literal notranslate"><span class="pre">set_tpu_launch_env</span></code> + <code class="docutils literal notranslate"><span class="pre">elastic_launch</span></code>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Manager</span></code> no longer fails on a struct-mode (Hydra) trainer config, which
+<code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">run</span></code> hands over for <code class="docutils literal notranslate"><span class="pre">accelerator:</span> <span class="pre">tpu</span></code>.</p></li>
+<li><p>On a TPU, <code class="docutils literal notranslate"><span class="pre">ToDevice</span></code> and <code class="docutils literal notranslate"><span class="pre">GPUCompose(compile=True)</span></code> now target the chip,
+<code class="docutils literal notranslate"><span class="pre">make_it_fast()</span></code> keeps the default matmul precision, <code class="docutils literal notranslate"><span class="pre">compile=True</span></code>
+uses <code class="docutils literal notranslate"><span class="pre">backend=&quot;tpu&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">DeviceStatsMonitor</span></code> reports chip memory, and
+compiled programs are cached in <code class="docutils literal notranslate"><span class="pre">&lt;cache_dir&gt;/torch_tpu_cache</span></code>.
+<code class="docutils literal notranslate"><span class="pre">docs/source/tpu.rst</span></code> lists the known <code class="docutils literal notranslate"><span class="pre">torch_tpu</span></code> limitations.</p></li>
+</ul>
+<p><strong>New method</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">PMSN</span></code> (Prior Matching for Siamese Networks): extends <code class="docutils literal notranslate"><span class="pre">MSN</span></code> by replacing
+its uniform-prior mean-entropy regulariser with a KL-divergence term against
+an arbitrary prior distribution over prototypes (power-law by default,
+<code class="docutils literal notranslate"><span class="pre">&quot;uniform&quot;</span></code>, or a custom tensor), per Assran et al., “The Hidden Uniform
+Cluster Prior in Self-Supervised Learning” (ICLR 2023). Registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">VISReg</span></code>: multi-view invariance combined with a sliced-Wasserstein
+goodness-of-fit regulariser (center + scale + sliced inverse-CDF/quantile
+terms) that pushes embeddings toward an isotropic standard Gaussian — a
+drop-in alternative to <code class="docutils literal notranslate"><span class="pre">LeJEPA</span></code>’s Epps-Pulley SIGReg. The loss is a convex
+mix <code class="docutils literal notranslate"><span class="pre">(1</span> <span class="pre">-</span> <span class="pre">lamb)</span> <span class="pre">*</span> <span class="pre">invariance</span> <span class="pre">+</span> <span class="pre">lamb</span> <span class="pre">*</span> <span class="pre">visreg</span></code>. Registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with an Imagenette
+ViT-S/16 benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet10/visreg-vit-small.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DirectPred</span></code>: BYOL whose linear predictor is not trained but set in
+closed form from a running correlation estimate of the online projections
+(shared eigenvectors, square-root eigenvalues plus a small boost), per Tian,
+Chen and Ganguli, “Understanding self-supervised learning dynamics without
+contrastive pairs” (ICML 2021). Adds <code class="docutils literal notranslate"><span class="pre">stable_pretraining.backbone.DirectPredictor</span></code>
+(statistics and weight kept as buffers, so they are checkpointed), the
+<code class="docutils literal notranslate"><span class="pre">directpred</span></code> forward function, and the <code class="docutils literal notranslate"><span class="pre">DirectPred</span></code> method class (also
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.DirectPred</span></code>; it trains directly with <code class="docutils literal notranslate"><span class="pre">Manager</span></code>), with a
+CIFAR-10 ResNet-18 benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/directpred-resnet18.py</span></code>.
+Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ADNCE</span></code>: adaptive negative weighting for contrastive learning, following
+Wu et al., “Understanding Contrastive Learning via Distributionally Robust
+Optimization” (NeurIPS 2023). Adds <code class="docutils literal notranslate"><span class="pre">ADNCELoss</span></code>, a composable <code class="docutils literal notranslate"><span class="pre">adnce</span></code> forward
+function, an <code class="docutils literal notranslate"><span class="pre">ADNCE</span></code> method class, and a CIFAR-10/CIFAR-100 benchmark
+with a matched SimCLR baseline and held-out frozen-feature evaluation. The
+loss uses stable logarithmic calculations and gradient-preserving distributed
+gathering while retaining the authors’ image-loss stop-gradient convention.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">AlignUniform</span></code>: two-view self-supervised learning that directly optimizes
+positive-pair alignment and embedding uniformity on L2-normalized
+projections, per Wang and Isola (ICML 2020). Includes a CIFAR-10 ResNet-18
+benchmark using the same training setup as SimCLR.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">All4One</span></code>: neighbour, centroid, and feature contrast with parameter-only
+momentum teachers and a shared neighbour-attention encoder. Includes a
+composable forward, reusable loss and queue components, pretraining and
+frozen linear evaluation examples. <code class="docutils literal notranslate"><span class="pre">TeacherStudentWrapper</span></code> gains
+keyword-only <code class="docutils literal notranslate"><span class="pre">update_buffers</span></code> (parameter-only EMA) and <code class="docutils literal notranslate"><span class="pre">ema_schedule</span></code>
+(<code class="docutils literal notranslate"><span class="pre">&quot;epoch&quot;</span></code> default, or per-optimizer-step cosine in
+<code class="docutils literal notranslate"><span class="pre">TeacherStudentCallback</span></code>); defaults keep the previous behaviour.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BayesNCL</span></code>: nonnegative contrastive learning with learned binary gates
+and Bernoulli KL regularization. Includes a two-view method class,
+composable forward function, and <code class="docutils literal notranslate"><span class="pre">BayesNCLLoss</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CAPI</span></code>: masked cluster prediction (Darcet et al., 2025) with position-wise distributed
+balancing, coordinate-preserving RoPE, a cross-attention predictor, disjoint
+optimization and checkpointed successful-step EMA. Includes reference
+configuration, numerical fixtures and a reduced-scale evaluation campaign.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CMC</span></code> (Contrastive Multiview Coding): contrasts the L (luminance) and ab
+(chrominance) channels of CIE Lab color space as two views of the same
+image, using two encoders (1-channel L and 2-channel ab) and <code class="docutils literal notranslate"><span class="pre">CLIPLoss</span></code> for the
+bidirectional InfoNCE objective between views, per Tian et al., “Contrastive
+Multiview Coding” (ECCV 2020). New <code class="docutils literal notranslate"><span class="pre">RGBToLabViews</span></code> transform
+(<code class="docutils literal notranslate"><span class="pre">stable_pretraining.data.transforms</span></code>) and <code class="docutils literal notranslate"><span class="pre">cmc</span></code> forward function
+(<code class="docutils literal notranslate"><span class="pre">stable_pretraining/forward.py</span></code>), with an optional per-rank FIFO memory
+bank (<code class="docutils literal notranslate"><span class="pre">queue_l</span></code>/<code class="docutils literal notranslate"><span class="pre">queue_ab</span></code>, following <code class="docutils literal notranslate"><span class="pre">PIRL</span></code>’s <code class="docutils literal notranslate"><span class="pre">UnsortedQueue</span></code>
+usage) for extra negatives beyond the in-batch/cross-GPU ones. The <code class="docutils literal notranslate"><span class="pre">CMC</span></code>
+method class (<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods.cmc</span></code>) takes
+<code class="docutils literal notranslate"><span class="pre">model(l_view,</span> <span class="pre">ab_view)</span></code> and returns a <code class="docutils literal notranslate"><span class="pre">CMCOutput</span></code>; a batch dict
+delegates to the <code class="docutils literal notranslate"><span class="pre">cmc</span></code> forward function, so it trains through
+<code class="docutils literal notranslate"><span class="pre">spt.Manager</span></code>/<code class="docutils literal notranslate"><span class="pre">Trainer.fit</span></code> like the other method classes. Registered
+in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>, <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, and the top-level
+<code class="docutils literal notranslate"><span class="pre">spt.CMC</span></code> namespace (including the <code class="docutils literal notranslate"><span class="pre">.pyi</span></code> stub), with a CIFAR-10
+ResNet-18 benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/cmc-resnet18.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CorInfoMax</span></code>: combines agreement between augmented views with running
+covariance log-determinants to discourage dimensional collapse, per Ozsoy
+et al., “Self-Supervised Learning with an Information Maximization Criterion”
+(NeurIPS 2022). Includes the <code class="docutils literal notranslate"><span class="pre">spt.CorInfoMax</span></code> method, composable
+<code class="docutils literal notranslate"><span class="pre">corinfomax</span></code> forward function, and <code class="docutils literal notranslate"><span class="pre">CorInfoMaxLoss</span></code> with checkpointed
+running statistics. Adds a CIFAR-10 pretraining and frozen linear evaluation
+recipe in <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/corinfomax-resnet18.py</span></code>, focused unit tests, and API
+documentation.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">COSTAR</span></code> (Counterfactual Self-Supervised Transformer): self-supervised
+pretraining for longitudinal histories, combining causal temporal and
+feature-wise attention with contrastive learning of full histories and their
+covariate, treatment and outcome components, per Meng et al., “COSTAR: Improved
+Temporal Counterfactual Estimation with Self-Supervised Learning”
+(arXiv:2311.00886). Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and
+<code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">CPLearn</span></code> (Collapse-Proof Non-Contrastive SSL, Sansone et al., ICML 2025):
+a linear + batch-norm + tanh projector matched against a frozen dictionary of
+random +/-1 codes, trained with a cross-entropy invariance term plus a
+uniform-prior matching term. No stop-gradient, momentum encoder or predictor.
+Adds the <code class="docutils literal notranslate"><span class="pre">CPLearn</span></code> method class, <code class="docutils literal notranslate"><span class="pre">CPLearnProjector</span></code>, <code class="docutils literal notranslate"><span class="pre">CPLearnLoss</span></code>
+(with <code class="docutils literal notranslate"><span class="pre">terms()</span></code> returning the invariance and prior terms for logging) and
+the <code class="docutils literal notranslate"><span class="pre">forward.cplearn</span></code> forward function. Defaults follow the official code;
+the points where the paper is ambiguous or differs from it (epsilon, tanh vs.
+L2 scaling, reverse-KL vs. cross-entropy prior, symmetrization, multi-GPU
+batch mean) are exposed as options and documented in the docstrings.
+Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>, at the top level as
+<code class="docutils literal notranslate"><span class="pre">spt.CPLearn</span></code> and in <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with a CIFAR-10 ResNet-18 benchmark
+under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/cplearn-resnet18.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DCL</span></code> (Decoupled Contrastive Learning): contrastive learning with positive
+pairs excluded from the loss denominator, per Yeh et al., “Decoupled
+Contrastive Learning” (ECCV 2022). Includes <code class="docutils literal notranslate"><span class="pre">DCLLoss</span></code>, the <code class="docutils literal notranslate"><span class="pre">dcl</span></code> forward
+function, and a method class supporting tensor and batch-dictionary calls.
+Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with a
+matched CIFAR-10 ResNet-18 comparison against SimCLR under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/dcl-resnet18.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DenseCL</span></code> (Dense Contrastive Learning): MoCo-style global contrastive
+loss combined with a dense, per-location contrastive loss between
+best-matching spatial features of two views, per Wang et al., “Dense
+Contrastive Learning for Self-Supervised Visual Pre-Training” (CVPR 2021).
+The key encoder is a momentum (EMA) copy of the backbone and both
+projection heads, and negatives come from queues of past keys that are
+all-gathered across GPUs under DDP. Adds the <code class="docutils literal notranslate"><span class="pre">DenseCL</span></code> method class, the
+<code class="docutils literal notranslate"><span class="pre">densecl</span></code> forward function and <code class="docutils literal notranslate"><span class="pre">DenseCLLoss</span></code>, registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>, <code class="docutils literal notranslate"><span class="pre">stable_pretraining.forward</span></code>,
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.losses</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with a CIFAR-10 ResNet-18
+benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/densecl-resnet18.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DIET</span></code> (Datum Index as Target): learns a representation by predicting each
+sample’s stable dataset index with a bias-free linear classifier under a
+label-smoothed cross-entropy loss (Balestriero, 2023).
+Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code> with a
+runnable CIFAR-100 ResNet-18 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar100/diet-resnet18.py</span></code> with online linear-probe, k-NN, and
+RankMe evaluation.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">DirectCLR</span></code>: symmetric cross-view InfoNCE (the existing <code class="docutils literal notranslate"><span class="pre">CLIPLoss</span></code>)
+on a fixed leading subvector of the encoder output, with no trainable
+projector, per Jing, Vincent, LeCun and Tian, “Understanding Dimensional
+Collapse in Contrastive Self-supervised Learning” (ICLR 2022). Adds the
+<code class="docutils literal notranslate"><span class="pre">directclr</span></code> forward function and the <code class="docutils literal notranslate"><span class="pre">DirectCLR</span></code> method class (also
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.DirectCLR</span></code>; it trains directly with <code class="docutils literal notranslate"><span class="pre">Manager</span></code>), with
+a ResNet-50 ImageNet-100 benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet100/directclr.py</span></code>.
+Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EquiMod</span></code>: adds an equivariance module to SimCLR, per Devillers &amp;
+Lefort, “EquiMod: An Equivariance Module to Improve Self-Supervised Learning”
+(ICLR 2023). A second projector and an augmentation-conditioned predictor map
+the embedding of the un-augmented image to the embedding of each augmented
+view, trained with a second NT-Xent loss. The heads live in a reusable
+<code class="docutils literal notranslate"><span class="pre">EquivarianceModule</span></code> whose <code class="docutils literal notranslate"><span class="pre">augmentation_params</span></code> assembles the parameter
+vector from the records the transforms already write into each view. The
+<code class="docutils literal notranslate"><span class="pre">forward.equimod</span></code> forward function takes three views (<code class="docutils literal notranslate"><span class="pre">[un-augmented,</span>
+<span class="pre">augmented,</span> <span class="pre">augmented]</span></code>). <code class="docutils literal notranslate"><span class="pre">EquiMod</span></code> follows the method-class API: tensors
+in, <code class="docutils literal notranslate"><span class="pre">EquiModOutput</span></code> out, and a batch dict with a stage runs
+<code class="docutils literal notranslate"><span class="pre">forward.equimod</span></code>, so it trains through <code class="docutils literal notranslate"><span class="pre">Manager</span></code> as is.
+Comes with unit, CPU Manager training/requeue-resume (regression) and
+two-process DDP (distributed) tests. Registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with a CIFAR-10 ResNet-18
+benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/equimod-resnet18.py</span></code> (800 epochs,
+official recipe: 92.46% online linear top-1 vs 91.53% for the paired SimCLR
+baseline).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FlatNCE</span></code>: SimCLR-style two-view contrastive learning with the FlatNCE
+negative-only, self-normalized objective (Chen et al., 2021); adds <code class="docutils literal notranslate"><span class="pre">FlatNCELoss</span></code>,
+<code class="docutils literal notranslate"><span class="pre">forward.flatnce</span></code> and a CIFAR-10 benchmark
+(<a class="reference external" href="https://github.com/galilai-group/stable-pretraining/pull/494">PR #494</a>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FLIP</span></code>: image-text contrastive learning with image patches removed before
+transformer attention. Provides <code class="docutils literal notranslate"><span class="pre">spt.FLIP</span></code> and <code class="docutils literal notranslate"><span class="pre">spt.forward.flip</span></code>, reuses
+<code class="docutils literal notranslate"><span class="pre">MaskedEncoder</span></code> and <code class="docutils literal notranslate"><span class="pre">CLIPLoss</span></code>, and accepts an independent text encoder.
+Includes a reduced-scale COCO 2017 training/retrieval example and masking,
+gradient, checkpoint, and distributed tests.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FroSSL</span></code> (Skean et al., ECCV 2024): multiview joint-embedding learning
+with a trace-normalized Gram Frobenius regularizer and mean-view invariance.
+Includes <code class="docutils literal notranslate"><span class="pre">FroSSLLoss</span></code>, the dictionary-based <code class="docutils literal notranslate"><span class="pre">forward.frossl</span></code> function,
+a pre-wired <code class="docutils literal notranslate"><span class="pre">FroSSL</span></code> module, tests for checkpoint resume and two-process
+CPU DDP, and a CIFAR-10/ResNet-18 benchmark with an online probe and
+training-curve plotter.
+The loss follows the authors’ released multiview
+normalization, which does not mean-center projections.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">HCL</span></code> (Contrastive Learning with Hard Negative Samples): SimCLR-style
+contrastive learning that reweights negatives toward hard negatives
+(<code class="docutils literal notranslate"><span class="pre">beta</span></code>) and applies the debiasing correction of Debiased Contrastive
+Learning (<code class="docutils literal notranslate"><span class="pre">tau_plus</span></code>), per Robinson et al., ICLR 2021. <code class="docutils literal notranslate"><span class="pre">HCLLoss</span></code>
+(<code class="docutils literal notranslate"><span class="pre">stable_pretraining.losses</span></code>) matches the official implementation, is
+numerically stable at low temperatures, gathers negatives across ranks like
+<code class="docutils literal notranslate"><span class="pre">NTXEntLoss</span></code> (both now share the same gather / positive-index / self-mask
+helper), and is a drop-in <code class="docutils literal notranslate"><span class="pre">simclr_loss</span></code> for <code class="docutils literal notranslate"><span class="pre">forward.simclr</span></code>
+(<code class="docutils literal notranslate"><span class="pre">beta=0,</span> <span class="pre">tau_plus=0</span></code> recovers NT-Xent exactly). The <code class="docutils literal notranslate"><span class="pre">HCL</span></code> method class
+runs <code class="docutils literal notranslate"><span class="pre">forward.simclr</span></code> and trains directly with <code class="docutils literal notranslate"><span class="pre">Manager</span></code>; it is exported
+from <code class="docutils literal notranslate"><span class="pre">stable_pretraining</span></code> and <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and listed in
+<code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>. <code class="docutils literal notranslate"><span class="pre">benchmarks/stl10/hcl-resnet50.py</span></code> reproduces the paper’s
+STL-10 result (87.38% vs. 87.44% reported, ResNet-50, 400 epochs).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">IWM</span></code> (Image World Models): builds on I-JEPA so the predictor learns to
+apply photometric transformations in latent space, predicting a target view
+from a masked, corrupted source view conditioned on the action between them,
+per Garrido et al., “Learning and Leveraging World Models in Visual
+Representation Learning” (2024). Adds the <code class="docutils literal notranslate"><span class="pre">IWMAction</span></code> transform, which
+encodes that action from the parameters recorded by the augmentations, and a
+<code class="docutils literal notranslate"><span class="pre">query_cond_net</span></code> option on <code class="docutils literal notranslate"><span class="pre">FlexibleTransformer</span></code> to condition query
+tokens on a per-sample vector. Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>
+and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with an Imagenette ViT-S/16 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet10/iwm-vit-small.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">JEM</span></code> (Seitzer et al., “Scalable Patch-Level Self-Supervised Learning”,
+2026): a student ViT without class token is aligned with an EMA teacher on
+the patches two views share, at several depths, through categorical
+distributions; an entropy term over the batch and a term on patch-to-patch
+similarities prevent collapse, with no centering, Sinkhorn-Knopp or KoLeo.
+Adds the <code class="docutils literal notranslate"><span class="pre">jem</span></code> forward function, <code class="docutils literal notranslate"><span class="pre">JEMLoss</span></code>, the <code class="docutils literal notranslate"><span class="pre">AlignedMultiCrop</span></code>
+transform that cuts all views on one patch grid, and an Imagenette ViT-S/16
+benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet10/jem-vit-small.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LambdaJEPA</span></code> (λ-JEPA): multi-view invariance (to an EMA target, or
+between view pairs) combined with <code class="docutils literal notranslate"><span class="pre">SACRegLoss</span></code>, a sliced Gaussian moment
+regulariser (KL of the batch mean and covariance to a standard normal on a
+random orthonormal slice) applied to the per-image view centers of both the
+projections and the backbone embeddings, per Demirel et al., “λ-JEPA:
+Spectral Anti-Collapse Regularization for Self-Supervised Learning” (2026).
+<code class="docutils literal notranslate"><span class="pre">SACRegLoss</span></code> is in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.losses</span></code> and the composable form is
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.forward.lambda_jepa</span></code>. Registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> (also exported as <code class="docutils literal notranslate"><span class="pre">spt.LambdaJEPA</span></code>) and
+<code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with an ImageNet-100 ViT-S/16 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet100/lambdajepa-vit-small.py</span></code> and an ImageNet-1k ViT-B/16
+benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet1k/lambdajepa-vit-base.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LeHami</span></code> (Yalovetzky, Balestriero &amp; LeCun, 2026): a JEPA world model whose
+predictor is an action-conditioned separable Hamiltonian <code class="docutils literal notranslate"><span class="pre">K(p)</span> <span class="pre">+</span> <span class="pre">V(q,</span> <span class="pre">u)</span></code>
+integrated with an exactly symplectic leapfrog step, so rollouts preserve
+latent phase-space volume. Positions come from the encoder and momenta from
+Savitzky-Golay stencils on the latent trajectory; training unrolls the flow
+on its own predictions with SIGReg on the latents. Also exposes the reusable
+<code class="docutils literal notranslate"><span class="pre">SeparableHamiltonianFlow</span></code> and the <code class="docutils literal notranslate"><span class="pre">centered_momentum</span></code> /
+<code class="docutils literal notranslate"><span class="pre">causal_momentum</span></code> stencils, the <code class="docutils literal notranslate"><span class="pre">forward.lehami</span></code> forward function and
+<code class="docutils literal notranslate"><span class="pre">losses.LeHamiLoss</span></code>. <code class="docutils literal notranslate"><span class="pre">LeHami(video,</span> <span class="pre">action)</span></code> returns a <code class="docutils literal notranslate"><span class="pre">LeHamiOutput</span></code>
+and single frames give embeddings; <code class="docutils literal notranslate"><span class="pre">LeHami(batch,</span> <span class="pre">stage=...)</span></code> runs
+<code class="docutils literal notranslate"><span class="pre">forward.lehami</span></code> under <code class="docutils literal notranslate"><span class="pre">spt.Manager</span></code>. Exported as <code class="docutils literal notranslate"><span class="pre">spt.LeHami</span></code> and
+registered in <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LeVLJEPA</span></code>: adds bidirectional vision-language prediction with
+stop-gradient targets and per-modality SIGReg. Supports custom image and
+text encoders and includes a Flickr8k training example with a CLIP control
+and an ADE20K frozen-feature segmentation example. Paired CC12M benchmark
+recipes cover segmentation, classification and image-text retrieval.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LeWM</span></code> (LeWorldModel, Maes et al., 2026): an action-conditioned JEPA
+world model trained end-to-end from pixels with a latent prediction loss and
+SIGReg, with an autoregressive AdaLN-zero predictor. Exposed as
+<code class="docutils literal notranslate"><span class="pre">spt.LeWM</span></code>, <code class="docutils literal notranslate"><span class="pre">spt.forward.lewm</span></code> and <code class="docutils literal notranslate"><span class="pre">spt.losses.LeWMLoss</span></code>, with an
+OGBench Cube benchmark. Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and
+<code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LFR</span></code> (Learning From Randomness): learns from a single unaugmented view by
+predicting frozen random projections with per-projector heads, the new
+sample-wise <code class="docutils literal notranslate"><span class="pre">BatchwiseBarlowTwinsLoss</span></code> (global negatives under DDP), and the
+paper’s alternating encoder/predictor epochs. Includes Beta-initialized
+image projectors with weight dropout, DPP projector selection, a CIFAR-10
+benchmark with a same-seed random-init baseline, a multi-seed CPU digits
+example, and unit, regression and two-process DDP tests.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LocalDIM</span></code> (Local Deep InfoMax, Hjelm et al., ICLR 2019) with the
+Jensen-Shannon estimator: forward function <code class="docutils literal notranslate"><span class="pre">stable_pretraining.forward.local_dim</span></code>,
+losses <code class="docutils literal notranslate"><span class="pre">LocalDIMLoss</span></code> and <code class="docutils literal notranslate"><span class="pre">DIMPriorLoss</span></code> (optional adversarial prior
+matching), and the encode-and-dot-product critic <code class="docutils literal notranslate"><span class="pre">LocalGlobalCritic</span></code> /
+<code class="docutils literal notranslate"><span class="pre">DIMEmbedding</span></code> in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.backbone</span></code>, and the pre-wired
+method class <code class="docutils literal notranslate"><span class="pre">LocalDIM</span></code> (<code class="docutils literal notranslate"><span class="pre">spt.LocalDIM</span></code>). Only the local
+objective is implemented (no global DIM). Registered in <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with
+a CIFAR10 pretraining and frozen-encoder evaluation script under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/local-dim-dcgan.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LpJEPA</span></code> (Rectified LpJEPA): two-view mean squared error and rectified
+distribution matching with <code class="docutils literal notranslate"><span class="pre">RDMReg</span></code>. Includes a shared dictionary-based
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.forward.lpjepa</span></code> function and the <code class="docutils literal notranslate"><span class="pre">spt.LpJEPA</span></code> method
+class, with encoder features and rectified projections available for probing.
+Adds the <code class="docutils literal notranslate"><span class="pre">Sparsity</span></code> monitoring callback and a CIFAR-100 / ResNet-18 benchmark
+with three-seed results.
+See <a class="reference external" href="https://github.com/galilai-group/stable-pretraining/pull/453">PR #453</a>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MEC</span></code> (Maximum Entropy Coding): BYOL-style student/EMA-teacher
+architecture trained to maximize the coding length <code class="docutils literal notranslate"><span class="pre">log</span> <span class="pre">det(I</span> <span class="pre">+</span> <span class="pre">λC)</span></code> of
+the cross-view correlation, estimated with a truncated Taylor series, per
+Liu et al., “Self-Supervised Learning via Maximum Entropy Coding” (NeurIPS
+2022). Includes <code class="docutils literal notranslate"><span class="pre">MECLoss</span></code>, the <code class="docutils literal notranslate"><span class="pre">mec</span></code> forward function, and the
+reference <code class="docutils literal notranslate"><span class="pre">1/λ</span></code> warm-up. <code class="docutils literal notranslate"><span class="pre">MECLoss(symmetric=True)</span></code> adds an optional
+symmetrized cross-correlation that avoids a collapse of the paper’s
+objective at small scale (observed on CIFAR-10). Registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>, the top-level namespace, and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MMCR</span></code>: maximum manifold capacity representations with an explicit
+<code class="docutils literal notranslate"><span class="pre">[batch,</span> <span class="pre">views,</span> <span class="pre">features]</span></code> loss, FP32-or-higher SVD, differentiable
+distributed gathering, dict-based forward function and method class.
+Includes numerical/gradient tests and a CIFAR-10/ResNet-18 benchmark with a
+frozen ridge-probe evaluation under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">MSF</span></code> (Mean Shift for Self-Supervised Learning): extends <code class="docutils literal notranslate"><span class="pre">BYOL</span></code> by pulling
+the student prediction toward the mean of the target’s k nearest neighbours in
+a memory bank of past EMA-teacher embeddings, per Koohpayegani et al., “Mean
+Shift for Self-Supervised Learning” (ICCV 2021). As in the paper, the loss is
+asymmetric and only the target view’s embedding is added to the memory bank
+before the neighbour search; under DDP the targets of all ranks are gathered
+before they are enqueued, so the bank is global.
+Adds <code class="docutils literal notranslate"><span class="pre">spt.losses.MSFLoss</span></code> and the <code class="docutils literal notranslate"><span class="pre">stable_pretraining.forward.msf</span></code>
+forward function. Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>, the top-level
+namespace and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with an Imagenette ViT-S/16 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet10/msf-vit-small.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PCL</span></code> (Prototypical Contrastive Learning): extends MoCo-style
+instance contrastive learning with an EM-style training procedure.
+Momentum-encoder representations are periodically clustered with PyTorch
+k-means at multiple resolutions, and a concentration-scaled ProtoNCE
+objective provides prototype-level supervision. Includes EMA
+teacher/student encoders, a negative-key queue, clustering warm-up,
+checkpointable clustering state, and CIFAR-10 training and k-NN
+evaluation scripts in <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/</span></code>. Available as
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.PCL</span></code>. Based on Li et al., ICLR 2021.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PointJEPA</span></code>: point-cloud self-supervised pretraining with a PointNet patch
+tokenizer, spatial masking, an EMA teacher, and a Transformer predictor, per
+Saito, Kudeshia and Poovvancheri, “Point-JEPA” (arXiv:2404.16432). Adds the
+<code class="docutils literal notranslate"><span class="pre">point_jepa</span></code> forward function, <code class="docutils literal notranslate"><span class="pre">stable_pretraining.backbone.point_cloud</span></code>
+(<code class="docutils literal notranslate"><span class="pre">PointTokenizer</span></code>, <code class="docutils literal notranslate"><span class="pre">PointSequencer</span></code>, <code class="docutils literal notranslate"><span class="pre">PointJEPAMasking</span></code>,
+<code class="docutils literal notranslate"><span class="pre">PointTokenTransformer</span></code>, <code class="docutils literal notranslate"><span class="pre">farthest_point_indices</span></code>),
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.data.PointCloudTransform</span></code>, optional <code class="docutils literal notranslate"><span class="pre">context_pos</span></code> /
+<code class="docutils literal notranslate"><span class="pre">query_pos</span></code> arguments to <code class="docutils literal notranslate"><span class="pre">FlexibleTransformer.forward</span></code> and
+<code class="docutils literal notranslate"><span class="pre">download(backend=None)</span></code> for uncached streaming downloads, with a ShapeNet55
+benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/shapenet55/point-jepa.py</span></code>. Registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">PolyView</span></code> (Poly-View Contrastive Learning): generalizes SimCLR from 2 to
+<code class="docutils literal notranslate"><span class="pre">M</span></code> views per sample, per Shidani et al., “Poly-View Contrastive Learning”
+(ICLR 2024). Adds the <code class="docutils literal notranslate"><span class="pre">poly_view</span></code> forward function and two losses:
+<code class="docutils literal notranslate"><span class="pre">PVCLoss</span></code> with <code class="docutils literal notranslate"><span class="pre">aggregation=&quot;geometric&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;arithmetic&quot;</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">SufficientStatisticsLoss</span></code>. All three reduce to <code class="docutils literal notranslate"><span class="pre">NTXEntLoss</span></code> with two
+views. Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RC-aux</span></code>: adds a budget-conditioned reachability auxiliary objective for
+latent world models, with multi-horizon prediction, temporal positive and
+hard-negative pair construction, unit tests, documentation, and reproducible
+synthetic and offline Reacher experiments, following Li et al.,
+“Predictive but Not Plannable: RC-aux for Latent World Models” (NeurIPS 2026).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ReSA</span></code> (Representation Self-Assignment): contrastive learning whose targets
+are soft labels built by Sinkhorn-Knopp from the encoder’s own
+student-teacher similarities, per Weng et al., “Clustering Properties of
+Self-Supervised Learning” (ICML 2025). Adds <code class="docutils literal notranslate"><span class="pre">ReSALoss</span></code>, the <code class="docutils literal notranslate"><span class="pre">resa</span></code>
+forward function and the <code class="docutils literal notranslate"><span class="pre">ReSA</span></code> method class, registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining</span></code>, <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>,
+with ResNet-18 benchmarks under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/resa-resnet18.py</span></code> and
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar100/resa-resnet18.py</span></code> and the paper’s evaluation in
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/resa-resnet18-eval.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ReSSL</span></code> (Relational Self-Supervised Learning): student-teacher self-supervised
+learning that matches relational similarity distributions over a queue of
+teacher embeddings using weak teacher and strong student augmentations.
+Implements temperature-scaled relational cross-entropy, parameter-only EMA
+teacher updates, SplitBatchNorm, and DDP-compatible queue synchronization,
+per Zheng et al., “ReSSL: Relational Self-Supervised Learning with Weak
+Augmentation” (NeurIPS 2021). Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>
+and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with a CIFAR-10 ResNet-18 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/ressl-resnet18.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RINCE</span></code> (Robust InfoNCE): a contrastive learning method designed
+to improve robustness to noisy positive views. Reuses the SimCLR
+architecture with the RINCE objective from Chuang et al.,
+“Robust Contrastive Learning Against Noisy Views” (2022).
+Includes loss and method classes, unit tests, and a CIFAR-10 benchmark
+under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/rince-resnet18.py</span></code>. Registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RotNet</span></code> (Gidaris et al., “Unsupervised Representation Learning by
+Predicting Image Rotations”, ICLR 2018): classifies which of four rotations
+was applied to each image. Adds <code class="docutils literal notranslate"><span class="pre">forward.rotnet</span></code>, the <code class="docutils literal notranslate"><span class="pre">RotNet</span></code> method
+class (which also trains directly under <code class="docutils literal notranslate"><span class="pre">Manager</span></code> from batch dicts), and
+the paper’s <code class="docutils literal notranslate"><span class="pre">NetworkInNetwork</span></code> backbone. CIFAR-10 pretraining and
+frozen-feature evaluation scripts reproducing the official configs are under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/rotnet-nin.py</span></code> and <code class="docutils literal notranslate"><span class="pre">rotnet-nin-eval.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SCE</span></code> (Similarity Contrastive Estimation): combines instance
+discrimination with relational similarity targets from a momentum teacher.
+Includes <code class="docutils literal notranslate"><span class="pre">SCELoss</span></code>, a student-teacher encoder, an automatically updated
+embedding queue, a reusable <code class="docutils literal notranslate"><span class="pre">sce</span></code> forward function, unit and integration
+tests, and usage documentation.
+Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>
+(PR #485).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SFRIK</span></code>: two-view self-supervised learning with rotation-invariant kernels
+(Zheng et al., ICLR 2023), with a CIFAR-10 benchmark and usage documentation.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SigLIP</span></code>: language-image pretraining with a pairwise sigmoid loss instead
+of CLIP’s batch softmax, per Zhai et al., “Sigmoid Loss for Language Image
+Pre-Training” (ICCV 2023). Adds <code class="docutils literal notranslate"><span class="pre">SigLIPLoss</span></code> (learnable logit scale and
+bias; under DDP, scores local images against texts gathered from all ranks),
+the <code class="docutils literal notranslate"><span class="pre">siglip</span></code> forward function, and the <code class="docutils literal notranslate"><span class="pre">SigLIP</span></code> method class, which
+builds Hugging Face SigLIP towers (random init or <code class="docutils literal notranslate"><span class="pre">pretrained=True</span></code>,
+loading the checkpoint’s logit scale and bias) or wraps custom
+vision/text encoders. Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>, the
+top-level namespace, and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with a Flickr30k retrieval
+benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/flickr30k/siglip-vitb.py</span></code> (results in
+<code class="docutils literal notranslate"><span class="pre">benchmarks/flickr30k/RESULTS.md</span></code>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SimCo</span></code>: adds a symmetric cross-view contrastive loss with detached
+dual-temperature weighting, a composable forward function and a method class.
+The CIFAR-10/100 benchmark uses global negatives across DDP ranks.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SimDINOv2</span></code>: simple self-distillation without prototypes or clustering
+(cosine compression + Gaussian coding-rate expansion + masked patch cosine similarity),
+per Wu et al., “Simplifying DINO via Coding Rate Regularization”
+(arXiv:2502.10385). Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>, <code class="docutils literal notranslate"><span class="pre">stable_pretraining.losses</span></code>,
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.forward</span></code> (<code class="docutils literal notranslate"><span class="pre">forward.simdinov2</span></code>) and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>, with an
+Imagenette ViT-S/16 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet10/simdinov2-vit-small.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SpectralCL</span></code> (Spectral Contrastive Learning): contrastive learning with the
+spectral contrastive loss, <code class="docutils literal notranslate"><span class="pre">-2</span> <span class="pre">E[z</span> <span class="pre">.</span> <span class="pre">z+]</span> <span class="pre">+</span> <span class="pre">E[(z</span> <span class="pre">.</span> <span class="pre">z-)^2]</span></code>, per HaoChen et al.,
+“Provable Guarantees for Self-Supervised Deep Learning with Spectral
+Contrastive Loss” (NeurIPS 2021). It needs no temperature, momentum encoder,
+or stop-gradient; embeddings are confined to a ball of radius <code class="docutils literal notranslate"><span class="pre">sqrt(mu)</span></code>
+and the loss is divided by <code class="docutils literal notranslate"><span class="pre">mu</span></code>, as in the authors’ code. It accepts both
+tensors and the batch dicts of <code class="docutils literal notranslate"><span class="pre">Module</span></code>, so it trains directly with
+<code class="docutils literal notranslate"><span class="pre">Trainer</span></code> / <code class="docutils literal notranslate"><span class="pre">Manager</span></code>. Registered in <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>,
+exported as <code class="docutils literal notranslate"><span class="pre">stable_pretraining.SpectralCL</span></code>, and listed in <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.
+The loss is available as <code class="docutils literal notranslate"><span class="pre">stable_pretraining.losses.SpectralContrastiveLoss</span></code>
+and the composable forward as <code class="docutils literal notranslate"><span class="pre">stable_pretraining.forward.spectral</span></code>.
+Includes stable gradients for tiny embeddings, real two-process CPU/gloo DDP
+gradient tests, and a CIFAR-10 ResNet-18 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/spectral-resnet18.py</span></code> that seeds initialization and uses
+the same projector for the spectral and NT-Xent objectives.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SSL-EY</span></code>: centered two-view covariance objective, dict-based forward
+function, method class, and CIFAR-10 example (<a class="reference external" href="https://github.com/galilai-group/stable-pretraining/pull/463">#463</a>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SubJEPA</span></code>: action-conditioned latent prediction with frozen orthogonal
+subspace Gaussian regularization (Zhao et al., 2026). Includes the composable
+<code class="docutils literal notranslate"><span class="pre">subjepa</span></code> forward function, <code class="docutils literal notranslate"><span class="pre">SubJEPALoss</span></code>, and a reproducible translated
+handwritten-digits validation example.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">TS2Vec</span></code>: dilated time-series encoder, aligned context cropping and
+hierarchical contrastive loss, with cumulative encoder averaging,
+timestamp/series representations and a local UCR classification example.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">TWIST</span></code> (Twin Class Distribution Estimation): classifies two augmented
+views into <code class="docutils literal notranslate"><span class="pre">C</span></code> latent classes with a shared network ending in a batch
+normalisation and a softmax, and trains it with a single loss made of a
+consistency term (symmetric KL between the views), a sharpness term
+(per-sample entropy, minimised) and a diversity term (entropy of the
+batch-mean distribution, maximised), per Wang et al., “Self-Supervised
+Learning by Estimating Twin Class Distributions” (2021). Ships as
+<code class="docutils literal notranslate"><span class="pre">spt.losses.TWISTLoss</span></code> (DDP-correct global diversity term),
+<code class="docutils literal notranslate"><span class="pre">spt.forward.twist</span></code> and <code class="docutils literal notranslate"><span class="pre">spt.methods.TWIST</span></code> (two-view symmetric
+objective; no multi-crop, self-labeling or momentum encoder), with a
+CIFAR-10 ResNet-18 benchmark under <code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/twist-resnet18.py</span></code>
+and an Imagenette ViT-S/16 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/imagenet10/twist-vit-small.py</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">VIbCReg</span></code> (Variance-Invariance-better-Covariance Regularization): VICReg
+with an <code class="docutils literal notranslate"><span class="pre">IterNorm</span></code> whitening layer at the end of the projector and a
+scale-invariant feature-decorrelation term on the correlation matrix, per
+Lee &amp; Aune (2021). Adds <code class="docutils literal notranslate"><span class="pre">VIbCRegLoss</span></code>, the <code class="docutils literal notranslate"><span class="pre">backbone.IterNorm</span></code> layer,
+the <code class="docutils literal notranslate"><span class="pre">forward.vibcreg</span></code> forward function and the <code class="docutils literal notranslate"><span class="pre">VIbCReg</span></code> method class
+(<code class="docutils literal notranslate"><span class="pre">forward(view1,</span> <span class="pre">view2=None)</span></code>, or <code class="docutils literal notranslate"><span class="pre">forward(batch,</span> <span class="pre">stage=...)</span></code> to train
+with <code class="docutils literal notranslate"><span class="pre">Manager</span></code>), registered in
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>, the top-level namespace and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>.
+CIFAR-10 ResNet-18 benchmark under
+<code class="docutils literal notranslate"><span class="pre">benchmarks/cifar10/vibcreg-resnet18.py</span></code> (89.85 +/- 0.07% online linear
+top-1 over 3 seeds after 1000 epochs; solo-learn reference 91.18%), which
+also runs the VICReg baseline and the IterNorm ablation.</p></li>
+</ul>
+<p><strong>Online evaluation</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">OnlineKNN(multi_label=True,</span> <span class="pre">num_classes=C)</span></code> supports multi-hot targets of
+shape <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">C]</span></code> and works with torchmetrics’ multilabel metrics.</p></li>
+</ul>
+<p><strong>Performance</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">VICReg(fused_vicreg=True)</span></code> and <code class="docutils literal notranslate"><span class="pre">VICRegLoss(fused=True)</span></code> optionally use
+Triton to reduce covariance memory for wide projections on CUDA.
+PyTorch remains the default.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LeJEPA(fused_sigreg=True)</span></code> optionally computes SIGReg moments with Triton
+to reduce peak memory on CUDA, including DDP. The default remains PyTorch.</p></li>
+<li><p>LeJEPA now computes SIGReg over the global batch under DDP, including when
+the model is constructed before the process group is initialized.</p></li>
+</ul>
+<p><strong>Logging</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">OnlineProbe(log_on=&quot;step&quot;</span> <span class="pre">|</span> <span class="pre">&quot;epoch&quot;</span> <span class="pre">|</span> <span class="pre">&quot;both&quot;)</span></code> chooses when the probe loss
+and metrics are logged. The default, <code class="docutils literal notranslate"><span class="pre">&quot;both&quot;</span></code>, is unchanged.</p></li>
+</ul>
+<p><strong>Discoverability improvements</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code>: new root-level catalog table covering every method class and
+forward function with columns for forward fn, loss class, key callbacks, and
+paper reference. <code class="docutils literal notranslate"><span class="pre">stable_pretraining/forward.py</span></code> module docstring now
+cross-references <code class="docutils literal notranslate"><span class="pre">stable_pretraining/methods/</span></code> and <code class="docutils literal notranslate"><span class="pre">METHODS.md</span></code> for the full
+<code class="docutils literal notranslate"><span class="pre">LightningModule</span></code> catalog.</p></li>
+<li><p>Type annotations on the forward functions in <code class="docutils literal notranslate"><span class="pre">stable_pretraining/forward.py</span></code>:
+<code class="docutils literal notranslate"><span class="pre">batch:</span> <span class="pre">dict[str,</span> <span class="pre">Any]</span></code>, <code class="docutils literal notranslate"><span class="pre">stage:</span> <span class="pre">str</span></code>, and <code class="docutils literal notranslate"><span class="pre">-&gt;</span> <span class="pre">dict[str,</span> <span class="pre">torch.Tensor]</span></code>
+return types. Added <code class="docutils literal notranslate"><span class="pre">stable_pretraining/py.typed</span></code> PEP 561 marker so mypy and
+pyright treat the package as typed.</p></li>
+<li><p>Top-level namespace: <code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code> is now exposed as a lazy
+submodule. A curated set of common method classes (<code class="docutils literal notranslate"><span class="pre">SimCLR</span></code>, <code class="docutils literal notranslate"><span class="pre">BYOL</span></code>,
+<code class="docutils literal notranslate"><span class="pre">DINO</span></code>, <code class="docutils literal notranslate"><span class="pre">DINOv2</span></code>, <code class="docutils literal notranslate"><span class="pre">VICReg</span></code>, <code class="docutils literal notranslate"><span class="pre">MAE</span></code>, <code class="docutils literal notranslate"><span class="pre">NNCLR</span></code>, <code class="docutils literal notranslate"><span class="pre">SwAV</span></code>,
+<code class="docutils literal notranslate"><span class="pre">BarlowTwins</span></code>) are hoisted into the top-level <code class="docutils literal notranslate"><span class="pre">__all__</span></code> and
+<code class="docutils literal notranslate"><span class="pre">_LAZY_ATTRS</span></code>, making <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">stable_pretraining</span> <span class="pre">as</span> <span class="pre">spt;</span> <span class="pre">spt.SimCLR</span></code>
+work without a deep import. The full catalog remains under
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.methods</span></code>.</p></li>
+<li><p>Agent compatibility files: <code class="docutils literal notranslate"><span class="pre">AGENTS.md</span></code> (canonical instructions for all coding
+agents — repository layout, import patterns, core concepts, naming conventions,
+step-by-step guide for adding a new SSL method, and key design decisions);
+<code class="docutils literal notranslate"><span class="pre">CLAUDE.md</span></code> updated to point to <code class="docutils literal notranslate"><span class="pre">AGENTS.md</span></code> and add Claude-specific workflow
+notes; <code class="docutils literal notranslate"><span class="pre">.github/copilot-instructions.md</span></code> and <code class="docutils literal notranslate"><span class="pre">.cursor/rules</span></code> added as thin
+wrappers for GitHub Copilot and Cursor respectively.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Module</span></code> docstrings: added or expanded docstrings for <code class="docutils literal notranslate"><span class="pre">training_step</span></code>,
+<code class="docutils literal notranslate"><span class="pre">validation_step</span></code>, <code class="docutils literal notranslate"><span class="pre">test_step</span></code>, <code class="docutils literal notranslate"><span class="pre">predict_step</span></code>, <code class="docutils literal notranslate"><span class="pre">on_train_start</span></code>,
+<code class="docutils literal notranslate"><span class="pre">rescale_loss_for_grad_acc</span></code>, and <code class="docutils literal notranslate"><span class="pre">after_manual_backward</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">spt</span></code> CLI: new <code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">web</span></code> subcommand launches a local, dependency-free
+web viewer (stdlib <code class="docutils literal notranslate"><span class="pre">http.server</span></code> + Server-Sent Events, NFS-safe). Reads
+<code class="docutils literal notranslate"><span class="pre">sidecar.json</span></code> + <code class="docutils literal notranslate"><span class="pre">metrics.csv</span></code> (and optional <code class="docutils literal notranslate"><span class="pre">media.jsonl</span></code>) under a
+given directory and renders a wandb-like UI with a metric tree, multi-run
+filter chips, group-by/sort, light/dark theme toggle, in-chart synced
+cursor tooltip, run-config modal, and a landing-page activity overview.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">web</span></code> defaults to <code class="docutils literal notranslate"><span class="pre">{cache_dir}/runs</span></code> when no path is passed.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RegistryLogger.log_image</span></code> / <code class="docutils literal notranslate"><span class="pre">log_video</span></code>: new methods matching
+Lightning’s <code class="docutils literal notranslate"><span class="pre">WandbLogger</span></code> signatures. Existing callbacks gating on
+<code class="docutils literal notranslate"><span class="pre">hasattr(logger,</span> <span class="pre">&quot;log_image&quot;)</span></code> start writing to disk without code
+changes. Files land under <code class="docutils literal notranslate"><span class="pre">{run_dir}/media/&lt;safe_tag&gt;/</span></code> with an
+append-only <code class="docutils literal notranslate"><span class="pre">media.jsonl</span></code> manifest. The web viewer renders these
+alongside scalar charts in the same metric tree.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Manager._resolve_run_dir</span></code> is now DDP-safe: rank-0 picks the
+<code class="docutils literal notranslate"><span class="pre">run_dir</span></code> and atomically publishes it under
+<code class="docutils literal notranslate"><span class="pre">{cache_dir}/.rank_handoff/&lt;launch_key&gt;</span></code>; non-zero ranks block on
+that handoff and adopt the same value. Prevents ranks from generating
+divergent uuids and writing inconsistent <code class="docutils literal notranslate"><span class="pre">.slurm_index</span></code> entries (a
+silent data-loss source on multi-rank preempt+requeue). Rank detection
+uses Lightning’s <code class="docutils literal notranslate"><span class="pre">rank_zero_only.rank</span></code>. Override timeout via
+<code class="docutils literal notranslate"><span class="pre">SPT_RANK_HANDOFF_TIMEOUT_S</span></code>.</p></li>
+<li><p>New documentation pages: <a class="reference internal" href="../cache_dir/"><span class="doc">Cache directory &amp; run layout</span></a> (run directory layout,
+resume / requeue / DDP semantics, media layout) and <a class="reference internal" href="../cli/"><span class="doc">CLI reference</span></a>
+(full <code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">run</span></code> / <code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">web</span></code> / <code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">registry</span></code> reference).</p></li>
+<li><p>New API pages: <a class="reference internal" href="../api/registry/"><span class="doc">stable_pretraining.registry</span></a> (RegistryLogger + Registry query)
+and <a class="reference internal" href="../api/web/"><span class="doc">stable_pretraining.web</span></a> (<code class="docutils literal notranslate"><span class="pre">serve</span></code> entry point).</p></li>
+</ul>
+<p><strong>spt web — viewer improvements</strong></p>
+<ul class="simple">
+<li><p><strong>State persistence &amp; shareable URLs</strong>: all interactive state
+(selected runs, filters, group-by, sort, x-axis, smoothing, log-y, active
+tab, theme) is serialised to <code class="docutils literal notranslate"><span class="pre">localStorage</span></code> on every mutation and restored
+on load. The URL fragment is kept in sync (<code class="docutils literal notranslate"><span class="pre">#runs=…&amp;tab=…</span></code>) so copying the
+address bar produces a link that reopens the exact same selection.</p></li>
+<li><p><strong>Chart value annotations</strong>: each metric chart now has a compact table below
+it showing the last and best value for every visible series. The best row is
+highlighted; clicking a row toggles that series on/off. Lower-is-better is
+inferred automatically from metric names containing <code class="docutils literal notranslate"><span class="pre">loss</span></code>, <code class="docutils literal notranslate"><span class="pre">err</span></code>,
+<code class="docutils literal notranslate"><span class="pre">perplexity</span></code>, or <code class="docutils literal notranslate"><span class="pre">ppl</span></code>.</p></li>
+<li><p><strong>Runs table view</strong>: a fourth <strong>table</strong> tab renders a horizontally-scrollable
+grid with one row per visible run and one column per hparam/summary key. Cells
+whose values differ across runs are highlighted in amber; identical cells are
+dimmed. Columns are sortable by click and filterable by a search box. The
+run-ID column and header row are sticky.</p></li>
+<li><p><strong>Run display names</strong>: the sidebar and table now show <code class="docutils literal notranslate"><span class="pre">display_name</span></code> as the
+primary label with the raw path shown as a dimmed hint. Double-clicking the
+label opens an inline editor; changes are persisted via <code class="docutils literal notranslate"><span class="pre">PATCH</span> <span class="pre">/api/run-meta</span></code>.</p></li>
+<li><p><strong>Notes editing</strong>: the run detail modal has an editable notes textarea that
+auto-resizes to its content. Notes are saved on blur or <code class="docutils literal notranslate"><span class="pre">Ctrl+Enter</span></code> via
+<code class="docutils literal notranslate"><span class="pre">PATCH</span> <span class="pre">/api/run-meta</span></code>.</p></li>
+<li><p><strong>Log auto-refresh / live tail</strong>: the <code class="docutils literal notranslate"><span class="pre">.out</span></code> and <code class="docutils literal notranslate"><span class="pre">.err</span></code> tabs auto-refresh
+every 10 s while the selected run is running or stale, showing a pulsing
+<strong>live</strong> badge. A pause button stops the timer; a refresh button triggers a
+manual fetch. Scroll position is preserved when the user has scrolled up.</p></li>
+<li><p><strong>Elapsed time / duration</strong>: each run row and the detail modal now show the
+elapsed or total duration. Running runs tick forward every 60 s without a full
+re-render. <code class="docutils literal notranslate"><span class="pre">RegistryLogger.finalize()</span></code> now records <code class="docutils literal notranslate"><span class="pre">ended_at</span></code> in the
+sidecar so completed durations survive restarts.</p></li>
+<li><p><strong>Heartbeat staleness</strong>: runs whose heartbeat file is more than 5 minutes old
+are flagged as <strong>stale</strong> with an amber ⚠ indicator in the sidebar, topbar
+stats, detail modal, figures overview, and activity timeline. Filters,
+group-by, and sort all treat stale as a distinct status value via a centralised
+<code class="docutils literal notranslate"><span class="pre">effectiveStatus()</span></code> helper.</p></li>
+<li><p><strong>Scatter plot</strong>: the figures tab renders a scatter plot below the metric
+charts when two or more runs are visible. X and Y axes are independently
+selectable from any numeric <code class="docutils literal notranslate"><span class="pre">hparams.*</span></code> or <code class="docutils literal notranslate"><span class="pre">summary.*</span></code> key across visible
+runs. Each run contributes one point (its final summary scalar). Axis
+selection is persisted to <code class="docutils literal notranslate"><span class="pre">localStorage</span></code>.</p></li>
+<li><p><strong>CSV export</strong>: a <strong>download CSV</strong> button in the figures toolbar downloads all
+visible metrics for the currently selected runs as a flat CSV
+(<code class="docutils literal notranslate"><span class="pre">run_id,</span> <span class="pre">run_name,</span> <span class="pre">metric,</span> <span class="pre">step,</span> <span class="pre">epoch,</span> <span class="pre">value</span></code>). Only the runs and metrics
+currently in view (respecting the metric-search filter) are included. No
+server round-trip — the data is built entirely from the in-memory metrics
+cache.</p></li>
+<li><p><strong>Zoom reset</strong>: drag-selecting a region on any chart zooms all charts
+simultaneously (shared sync key). A <strong>⤢</strong> reset button appears in the chart
+title bar after zooming and resets all charts to their full x-range in one
+click. The drag-selection region is now styled with an accent-coloured border
+and fill.</p></li>
+<li><p><strong>Sidebar resize + virtual scroll</strong>: the sidebar can be dragged to any width
+between 160 px and 600 px; the chosen width is persisted. The
+search/filter/sort controls are now fixed at the top of the sidebar while the
+run list scrolls independently below them. When more than 300 ungrouped runs
+are visible, the run list switches to a virtual-scroll window so SSE updates
+remain smooth at scale.</p></li>
+<li><p><strong>Keyboard shortcuts</strong>: <code class="docutils literal notranslate"><span class="pre">/</span></code> focuses metric search, <code class="docutils literal notranslate"><span class="pre">r</span></code> focuses run
+search, <code class="docutils literal notranslate"><span class="pre">t</span></code> cycles tabs, <code class="docutils literal notranslate"><span class="pre">Shift+A</span></code> selects all, <code class="docutils literal notranslate"><span class="pre">Shift+C</span></code> clears all,
+<code class="docutils literal notranslate"><span class="pre">?</span></code> opens a help popover listing all shortcuts. <code class="docutils literal notranslate"><span class="pre">Esc</span></code> exits focused inputs
+and dismisses all modals and popovers.</p></li>
+<li><p><strong>Tag editing</strong>: run tags are now displayed as editable pills in the detail
+modal. Clicking <strong>star</strong> on a pill removes the tag; a dashed <code class="docutils literal notranslate"><span class="pre">+</span> <span class="pre">tag</span></code> input
+with autocomplete (populated from tags on other runs) adds new ones. All
+changes are persisted via <code class="docutils literal notranslate"><span class="pre">PATCH</span> <span class="pre">/api/run-meta</span></code> with optimistic updates and
+revert on failure.</p></li>
+</ul>
+<p><strong>Bug fixes</strong></p>
+<ul class="simple">
+<li><p>Benchmarks and examples: <code class="docutils literal notranslate"><span class="pre">RandomSolarize</span></code> ran with <code class="docutils literal notranslate"><span class="pre">threshold=0.5</span></code> on
+PIL images, whose pixels range over 0-255, so it inverted almost every pixel
+instead of those above half brightness. The call sites that run before
+<code class="docutils literal notranslate"><span class="pre">ToImage</span></code> now use <code class="docutils literal notranslate"><span class="pre">threshold=128</span></code>; earlier benchmark numbers used the
+stronger augmentation (#491).</p></li>
+<li><p>2D and 3D RoPE applied only half of their frequencies, each one twice, for the
+usual head dimensions (<code class="docutils literal notranslate"><span class="pre">head_dim</span> <span class="pre">//</span> <span class="pre">4</span></code> even in 2D, <code class="docutils literal notranslate"><span class="pre">head_dim</span> <span class="pre">//</span> <span class="pre">6</span></code> even in
+3D). Every frequency is now used once, as in 1D. This affects <code class="docutils literal notranslate"><span class="pre">Attention</span></code> and
+the models built on it with <code class="docutils literal notranslate"><span class="pre">use_rope=True</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;2d&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;3d&quot;</span></code> (<code class="docutils literal notranslate"><span class="pre">NEPA</span></code> by
+default) and <code class="docutils literal notranslate"><span class="pre">PositionalEncoding2D(pos_type=&quot;rope&quot;)</span></code>. Older checkpoints of
+models with 2D/3D RoPE attention still load without an error but give different
+outputs: retrain them, or keep the version they were trained with (#526).</p></li>
+<li><p>Importing <code class="docutils literal notranslate"><span class="pre">stable_pretraining</span></code> no longer fails when the application has
+already registered an OmegaConf <code class="docutils literal notranslate"><span class="pre">eval</span></code> resolver; that resolver is kept.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Module</span></code> with <code class="docutils literal notranslate"><span class="pre">precision=&quot;16-mixed&quot;</span></code>: gradients were clipped while still
+loss-scaled, so the effective limit was divided by the loss scale. The limit now
+applies to the true gradients, and value clipping no longer hides an overflow.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Manager</span></code> and <code class="docutils literal notranslate"><span class="pre">EnvironmentDumpCallback</span></code> Windows and <code class="docutils literal notranslate"><span class="pre">uv</span></code> compatibility
+(#503, #506): guard POSIX-only <code class="docutils literal notranslate"><span class="pre">SIGUSR1</span></code>, <code class="docutils literal notranslate"><span class="pre">SIGUSR2</span></code>, <code class="docutils literal notranslate"><span class="pre">SIGCONT</span></code>,
+unsupported integer SLURM preemption signals, and missing <code class="docutils literal notranslate"><span class="pre">os.getpgid</span></code> on
+Windows; fall back to <code class="docutils literal notranslate"><span class="pre">importlib.metadata</span></code> (preserving PEP 610
+<code class="docutils literal notranslate"><span class="pre">direct_url.json</span></code> editable <code class="docutils literal notranslate"><span class="pre">#subdirectory</span></code> and VCS provenance) when
+<code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">pip</span></code> is absent in <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">venv</span></code> environments.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">TeacherStudentCallback</span></code>: with <code class="docutils literal notranslate"><span class="pre">Trainer(max_steps=N)</span></code> and no <code class="docutils literal notranslate"><span class="pre">max_epochs</span></code>, the
+teacher was frozen every other epoch. The EMA coefficient now anneals over steps.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">stable_pretraining.registry</span></code> scanner: always record the discovered
+<code class="docutils literal notranslate"><span class="pre">run_dir</span></code> instead of <code class="docutils literal notranslate"><span class="pre">setdefault</span></code> (which preserved the pre-move path in
+<code class="docutils literal notranslate"><span class="pre">sidecar.json</span></code>), rebase <code class="docutils literal notranslate"><span class="pre">checkpoint_path</span></code> when it lives under the
+original <code class="docutils literal notranslate"><span class="pre">run_dir</span></code>, and re-upsert on incremental scans when a run directory
+has moved, so relocated caches are no longer marked <code class="docutils literal notranslate"><span class="pre">orphaned</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">web</span></code>: a nearly constant metric no longer stops the page from drawing its
+charts, and an error in one chart no longer prevents the others from updating.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">LinearWarmupThreeStepsAnnealing</span></code> kept the learning rate constant after
+warmup unless the number of post-warmup steps was a multiple of 5. The three
+drops now always happen; runs that already had them are unchanged.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">forward._get_views_list</span></code> counted the <code class="docutils literal notranslate"><span class="pre">batch_idx</span></code> that
+<code class="docutils literal notranslate"><span class="pre">Module.training_step</span></code> injects into every batch as an extra view when
+views were passed as named keys, so the two-view forward functions
+(<code class="docutils literal notranslate"><span class="pre">simclr</span></code>, <code class="docutils literal notranslate"><span class="pre">byol</span></code>, <code class="docutils literal notranslate"><span class="pre">directpred</span></code>, <code class="docutils literal notranslate"><span class="pre">vicreg</span></code>, <code class="docutils literal notranslate"><span class="pre">vibcreg</span></code>,
+<code class="docutils literal notranslate"><span class="pre">barlow_twins</span></code>, <code class="docutils literal notranslate"><span class="pre">swav</span></code>, <code class="docutils literal notranslate"><span class="pre">nnclr</span></code>) failed on named-view batches under <code class="docutils literal notranslate"><span class="pre">Manager</span></code>. Only dict entries
+are now treated as views.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">RankMe</span></code> used an epsilon of 1e-5 instead of the paper’s 1e-7 and read too high (2345 for
+2048 equally used dimensions, now 2051). New values are not comparable with older runs.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">run</span> <span class="pre">&lt;config&gt;</span> <span class="pre">-m</span></code> (SLURM multirun) failed with <code class="docutils literal notranslate"><span class="pre">No</span> <span class="pre">such</span> <span class="pre">option:</span> <span class="pre">-m</span></code>.
+The docs now use <code class="docutils literal notranslate"><span class="pre">spt</span> <span class="pre">run</span></code> and the current <code class="docutils literal notranslate"><span class="pre">OnlineProbe</span></code> / <code class="docutils literal notranslate"><span class="pre">OnlineKNN</span></code>
+arguments.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EnvironmentDumpCallback</span></code>: when <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">pip</span> <span class="pre">freeze</span></code> is unavailable
+(e.g. <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">venv</span></code> without pip), fall back to <code class="docutils literal notranslate"><span class="pre">importlib.metadata</span></code> instead
+of recording 0 packages.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">multi_block_mask</span></code> ignored its <code class="docutils literal notranslate"><span class="pre">seed</span></code> argument and always drew from the
+global RNG. The same <code class="docutils literal notranslate"><span class="pre">seed</span></code> now gives the same masks on the same device type.
+The default is now <code class="docutils literal notranslate"><span class="pre">None</span></code> (global RNG) instead of <code class="docutils literal notranslate"><span class="pre">0</span></code>, so unseeded calls are
+unchanged.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ModuleSummary</span></code> and <code class="docutils literal notranslate"><span class="pre">LoggingCallback</span></code> log their tables after a real line
+break instead of a literal <code class="docutils literal notranslate"><span class="pre">\n</span></code>, and <code class="docutils literal notranslate"><span class="pre">LoggingCallback</span></code> only colors metric
+names and values when stdout is a TTY and <code class="docutils literal notranslate"><span class="pre">NO_COLOR</span></code> is unset or empty, so
+output redirected to a file or pipe no longer contains raw ANSI escape codes.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">vit_hf</span></code>: state dicts saved with transformers &lt; 5.9 load again with
+<code class="docutils literal notranslate"><span class="pre">load_state_dict</span></code> under newer versions (#527). This restores model weights only.
+Transformers 5.9 changed the parameter order. When upgrading across 5.9,
+reinitialize the optimizer unless you remap its state by parameter name.</p></li>
+</ul>
+<p><strong>Dependencies</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">torchvision&gt;=0.21</span></code> is now required (previously unbounded).
+<code class="docutils literal notranslate"><span class="pre">stable_pretraining.data.transforms</span></code> calls the public
+<code class="docutils literal notranslate"><span class="pre">Transform.make_params</span></code> / <code class="docutils literal notranslate"><span class="pre">Transform.transform</span></code> hooks that torchvision
+introduced in 0.21 (paired with torch 2.6); on older torchvision they are
+still named <code class="docutils literal notranslate"><span class="pre">_get_params</span></code> / <code class="docutils literal notranslate"><span class="pre">_transform</span></code> and every <code class="docutils literal notranslate"><span class="pre">spt</span></code> transform
+raised <code class="docutils literal notranslate"><span class="pre">AttributeError</span></code> when called.</p></li>
+</ul>
+</section>
+<section id="version-0-1">
+<h2>Version 0.1<a class="headerlink" href="#version-0-1" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Added <cite>matmul_precision</cite> config parameter to control TensorFloat-32 (TF32) precision on Ampere and newer GPUs.</p></li>
+<li><p>Base trainer offering the basic functionalities of stable-SSL (logging, checkpointing, data loading etc).</p></li>
+<li><p>Template trainers for supervised and self-supervised learning (general joint embedding, JEPA, and teacher student models).</p></li>
+<li><p>Examples of self-supervised learning methods : SimCLR, Barlow Twins, VicReg, DINO, MoCo, SimSiam.</p></li>
+<li><p>Classes to load templates neural networks (backbone, projector, etc).</p></li>
+<li><p>LARS optimizer.</p></li>
+<li><p>Linear warmup schedulers.</p></li>
+<li><p>Loss functions: NTXEnt, Barlow Twins, Negative Cosine Similarity, VICReg.</p></li>
+<li><p>Base classes for multi-view dataloaders.</p></li>
+<li><p>Functionalities to read the loggings and easily export the results.</p></li>
+<li><p>RankMe, LiDAR metrics to monitor training.</p></li>
+<li><p>Examples of extracting run data from WandB and utilizing it to create figures.</p></li>
+<li><p>Fixed a bug in the logging functionality.</p></li>
+</ul>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">stable-pretraining</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../contributing/"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Contributing</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#unreleased">Unreleased</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-1">Version 0.1</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By stable-pretraining team
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2024, stable-pretraining team.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
